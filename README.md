@@ -1,14 +1,4 @@
-## Hi there 👋
-
-<!--
-**gundetihansika3-cloud/gundetihansika3-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m lookin# 💫 About Me:
+# 💫 About Me:
 Hi, I'm Hansika 👋<br><br>- 🎓 Computer Science Engineering student.<br>- 💡 Interested in software development and emerging technologies.<br>- 🧩 Enjoy solving problems and exploring new concepts.<br>- 🌱 Continuously developing my technical skills.<br>- 🚀 Working towards building real-world projects.<br>- 🎯 Aspiring to become a skilled software developer.
 
 
@@ -28,9 +18,4 @@ Hi, I'm Hansika 👋<br><br>- 🎓 Computer Science Engineering student.<br>- �
 ---
 [![](https://komarev.com/ghpvc/?username=gundetihansika3-cloud&icon=0&color=11)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->g for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
